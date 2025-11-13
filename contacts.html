@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-laptop-code me-2"></i>
+                МБОУ Лицей №8
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Об учителе</a></li>
+                    <li class="nav-item"><a class="nav-link" href="subject.html">Информатика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="students.html">Ученикам</a></li>
+                    <li class="nav-item"><a class="nav-link" href="materials.html">Методкопилка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 pt-4">
+        <div class="row">
+    <div class="col-lg-8">
+        <h1 class="mb-4">Контакты</h1>
+        
+        <!-- Контактная форма -->
+        <div class="card mb-5">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0"><i class="fas fa-envelope me-2"></i>Написать сообщение</h4>
+            </div>
+            <div class="card-body">
+                <form id="contactForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="name" class="form-label">Ваше имя *</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Ваш email *</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Тема сообщения *</label>
+                        <select class="form-select" id="subject" required>
+                            <option value="">Выберите тему</option>
+                            <option value="question">Вопрос по предмету</option>
+                            <option value="grades">Вопрос об оценках</option>
+                            <option value="olympiad">Олимпиады и конкурсы</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Текст сообщения *</label>
+                        <textarea class="form-control" id="message" rows="5" required></textarea>
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="consent" required>
+                        <label class="form-check-label" for="consent">
+                            Я согласен на обработку персональных данных
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        <i class="fas fa-paper-plane me-2"></i>Отправить сообщение
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <!-- Контактная информация -->
+        <div class="card mb-4">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="fas fa-info-circle me-2"></i>Контактная информация</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex mb-3">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-school text-primary"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6>Адрес лицея</h6>
+                        <p class="mb-0">г. Москва, ул. Образцова, д. 8</p>
+                    </div>
+                </div>
+                <div class="d-flex mb-3">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-envelope text-primary"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6>Email</h6>
+                        <p class="mb-0">a.ivanova@licey8.ru</p>
+                    </div>
+                </div>
+                <div class="d-flex mb-3">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-phone text-primary"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6>Телефон учительской</h6>
+                        <p class="mb-0">+7 (495) 123-45-67</p>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-clock text-primary"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6>Часы консультаций</h6>
+                        <p class="mb-0">Понедельник, среда: 15:00-16:00<br>Кабинет 305</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Карта -->
+        <div class="card">
+            <div class="card-header bg-warning text-dark">
+                <h5 class="mb-0"><i class="fas fa-map-marker-alt me-2"></i>Мы на карте</h5>
+            </div>
+            <div class="card-body">
+                <div class="bg-light p-4 text-center">
+                    <i class="fas fa-map fa-3x text-muted mb-3"></i>
+                    <p class="mb-0">Здесь будет интерактивная карта с расположением лицея</p>
+                    <small class="text-muted">г. Москва, ул. Образцова, д. 8</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>МБОУ Лицей №8</h5>
+                    <p>Учитель информатики - Иванова Анна Петровна</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3"><i class="fab fa-vk fa-2x"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-telegram fa-2x"></i></a>
+                        <a href="#" class="text-light"><i class="fas fa-envelope fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p>&copy; 2024 Сайт учителя информатики. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

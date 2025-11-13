@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ученикам и родителям</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-laptop-code me-2"></i>
+                МБОУ Лицей №8
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Об учителе</a></li>
+                    <li class="nav-item"><a class="nav-link" href="subject.html">Информатика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="students.html">Ученикам</a></li>
+                    <li class="nav-item"><a class="nav-link" href="materials.html">Методкопилка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 pt-4">
+        <div class="row">
+    <div class="col-lg-8">
+        <h1 class="mb-4">Ученикам и родителям</h1>
+        
+        <!-- Расписание -->
+        <div class="card mb-5">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0"><i class="fas fa-calendar-alt me-2"></i>Расписание уроков</h4>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>День недели</th>
+                                <th>Класс</th>
+                                <th>Время</th>
+                                <th>Кабинет</th>
+                                <th>Тема</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Понедельник</td>
+                                <td>8А</td>
+                                <td>10:00-10:45</td>
+                                <td>305</td>
+                                <td>Алгоритмы и программирование</td>
+                            </tr>
+                            <tr>
+                                <td>Понедельник</td>
+                                <td>9Б</td>
+                                <td>11:00-11:45</td>
+                                <td>305</td>
+                                <td>Основы HTML</td>
+                            </tr>
+                            <tr>
+                                <td>Вторник</td>
+                                <td>10А</td>
+                                <td>09:00-09:45</td>
+                                <td>305</td>
+                                <td>Подготовка к ЕГЭ</td>
+                            </tr>
+                            <tr>
+                                <td>Среда</td>
+                                <td>7Б</td>
+                                <td>12:00-12:45</td>
+                                <td>305</td>
+                                <td>Устройство компьютера</td>
+                            </tr>
+                            <tr>
+                                <td>Четверг</td>
+                                <td>11А</td>
+                                <td>14:00-14:45</td>
+                                <td>305</td>
+                                <td>Решение задач ЕГЭ</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- График контрольных -->
+        <div class="card mb-5">
+            <div class="card-header bg-warning text-dark">
+                <h4 class="mb-0"><i class="fas fa-clipboard-list me-2"></i>График контрольных работ</h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5>2 четверть</h5>
+                        <ul class="list-group">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                8 класс - Алгоритмы
+                                <span class="badge bg-primary rounded-pill">15.11.2024</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                9 класс - HTML/CSS
+                                <span class="badge bg-primary rounded-pill">20.11.2024</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                10 класс - Python
+                                <span class="badge bg-primary rounded-pill">25.11.2024</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h5>3 четверть</h5>
+                        <ul class="list-group">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                11 класс - Подготовка к ЕГЭ
+                                <span class="badge bg-primary rounded-pill">15.01.2025</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                7 класс - Информационные процессы
+                                <span class="badge bg-primary rounded-pill">20.01.2025</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Электронный журнал -->
+        <div class="card mb-5">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0"><i class="fas fa-book me-2"></i>Электронный журнал</h4>
+            </div>
+            <div class="card-body text-center py-5">
+                <i class="fas fa-external-link-alt fa-3x text-success mb-3"></i>
+                <h5>Для просмотра электронного дневника перейдите на официальный портал Лицея</h5>
+                <p class="text-muted">Оценки, домашние задания и расписание доступны в системе</p>
+                <a href="#" class="btn btn-success btn-lg">
+                    <i class="fas fa-external-link-alt me-2"></i>Перейти в электронный журнал
+                </a>
+            </div>
+        </div>
+
+        <!-- Часто задаваемые вопросы -->
+        <div class="card">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0"><i class="fas fa-question-circle me-2"></i>Часто задаваемые вопросы</h4>
+            </div>
+            <div class="card-body">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                Как исправить оценку?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Для исправления оценки необходимо:
+                                <ol>
+                                    <li>Выполнить дополнительное задание по теме</li>
+                                    <li>Подойти к учителю после уроков</li>
+                                    <li>Защитить выполненную работу</li>
+                                </ol>
+                                Исправление оценок возможно в течение 2 недель после их получения.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                Какое программное обеспечение нужно для уроков?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <strong>Обязательное ПО:</strong>
+                                <ul>
+                                    <li>Python 3.x</li>
+                                    <li>Visual Studio Code</li>
+                                    <li>Google Chrome</li>
+                                    <li>LibreOffice</li>
+                                </ul>
+                                Все программы бесплатны и доступны для скачивания.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                Как подготовиться к контрольной работе?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Рекомендации по подготовке:
+                                <ul>
+                                    <li>Повторить конспекты уроков</li>
+                                    <li>Выполнить практические задания из учебника</li>
+                                    <li>Посмотреть видеоуроки в разделе "Методическая копилка"</li>
+                                    <li>Пройти тренировочные тесты</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <!-- Боковая панель с полезными ресурсами -->
+        <div class="card mb-4">
+            <div class="card-header bg-secondary text-white">
+                <h5 class="mb-0"><i class="fas fa-link me-2"></i>Полезные ресурсы</h5>
+            </div>
+            <div class="card-body">
+                <div class="list-group">
+                    <a href="https://inf-ege.sdamgia.ru" class="list-group-item list-group-item-action" target="_blank">
+                        <i class="fas fa-graduation-cap me-2"></i>Решу ЕГЭ
+                    </a>
+                    <a href="https://python.org" class="list-group-item list-group-item-action" target="_blank">
+                        <i class="fab fa-python me-2"></i>Официальный сайт Python
+                    </a>
+                    <a href="https://code.visualstudio.com" class="list-group-item list-group-item-action" target="_blank">
+                        <i class="fas fa-code me-2"></i>Visual Studio Code
+                    </a>
+                    <a href="https://htmlacademy.ru" class="list-group-item list-group-item-action" target="_blank">
+                        <i class="fab fa-html5 me-2"></i>HTML Academy
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Рекомендуемая литература -->
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"><i class="fas fa-book me-2"></i>Рекомендуемая литература</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex mb-3">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-book fa-2x text-primary"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6>Информатика. 7-9 классы</h6>
+                        <small class="text-muted">Босова Л.Л., Босова А.Ю.</small>
+                    </div>
+                </div>
+                <div class="d-flex mb-3">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-book fa-2x text-primary"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6>Python для детей</h6>
+                        <small class="text-muted">Джейсон Бриггс</small>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-book fa-2x text-primary"></i>
+                    </div>
+                    <div class="flex-grow-1 ms-3">
+                        <h6>Подготовка к ЕГЭ по информатике</h6>
+                        <small class="text-muted">Поляков К.Ю.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+    </div>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>МБОУ Лицей №8</h5>
+                    <p>Учитель информатики - Иванова Анна Петровна</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3"><i class="fab fa-vk fa-2x"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-telegram fa-2x"></i></a>
+                        <a href="#" class="text-light"><i class="fas fa-envelope fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p>&copy; 2024 Сайт учителя информатики. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
